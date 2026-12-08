@@ -1,3 +1,4 @@
+```
 \<!-- ======================================================= -->
 
 \<!--                    ANIMATED HEADER                       -->
@@ -37,7 +38,8 @@
 \<!--                       ABOUT ME                           -->
 
 \<!-- ======================================================= -->
-
+```
+```
 ## 🌷 About Me
 
 Hey! I'm **Keerthanapriya**, a Computer Science and Engineering student who loves exploring technology, developing applications and learning new things.
